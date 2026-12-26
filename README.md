@@ -1,6 +1,6 @@
 # ![Harsh Bhatt — Backend Software Engineer](./banner.svg)
 
-**Ahmedabad, India** &nbsp; · &nbsp; [View my résumé (PDF)](./Harsh-Bhatt-Resume.pdf) &nbsp; · &nbsp; [Email me](mailto:bhattharsh610@gmail.com)
+**Ahmedabad, India** &nbsp; · &nbsp; [Download my résumé (PDF)](https://github.com/harsh5365/harsh5365/releases/download/resume/Harsh-Bhatt-Resume.pdf) &nbsp; · &nbsp; [Email me](mailto:bhattharsh610@gmail.com)
 
 I’ve spent seven years building PHP and Laravel applications at AZOVA. My favorite part of backend work is tracking down slow requests. At AZOVA, I cut query execution time by **30%** across several product modules.
 
